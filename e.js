@@ -2,7 +2,7 @@
 
 G.AddData({
   name: "Neverending E",
-  author: "Panda",
+  author: "painekillers",
   desc: "The E never ends!",
   engineVersion: 1,
   sheets: {"customSheet":"[link to sprite sheet here]"},
